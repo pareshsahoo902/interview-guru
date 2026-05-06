@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+websockets
+openai>=1.0.0
+sounddevice
+numpy
+openai-whisper
+pytesseract
+Pillow
+python-dotenv

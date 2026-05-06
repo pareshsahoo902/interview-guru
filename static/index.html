@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interview Copilot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Interview Copilot</h1>
+            <div id="status" class="status-disconnected">Disconnected</div>
+        </header>
+
+        <section id="setup-section">
+            <h2>Configuration</h2>
+            <p>Paste your resume or context below so the AI can tailor its answers.</p>
+            <textarea id="resume-input" placeholder="Experience: Software Engineer at...&#10;Skills: Python, JavaScript..."></textarea>
+            <button id="connect-btn">Connect & Start</button>
+        </section>
+
+        <section id="interview-section" style="display: none;">
+            <h2>Live Feed</h2>
+            <div id="feed">
+                <p class="placeholder-text">Listening for questions...</p>
+            </div>
+            <button id="disconnect-btn">Disconnect</button>
+        </section>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
